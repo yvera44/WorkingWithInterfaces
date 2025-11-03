@@ -1,4 +1,4 @@
 package com.pluralsight;
 
-public class CreditCard {
+public class CreditCard extends Account{
 }

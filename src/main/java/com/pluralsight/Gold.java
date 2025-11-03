@@ -1,4 +1,4 @@
 package com.pluralsight;
 
-public class Gold {
+public class Gold extends FixedAsset{
 }
